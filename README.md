@@ -1,11 +1,22 @@
-# CodeX Level 1 May 2025
+# CodeX Level 1 May 2026
 
-This Repo contains documentation and tutorials you can browse if you want to grow beyond what you learn on code.org. View these documents as paths to explore rather than tasks you must complete. Be creative and let your curiosity guide you.
+This repo contains supplemental documentation and tutorials for the May 2026
+Level 1 class. Use these documents as optional paths to explore beyond the main
+Moodle and Code.org work. They are references, examples, and study supports,
+not extra required assignments.
 
-* [Computer Skills](00-computer-skills.md) - background skills like typing, file management, and so on...
-* [HTML Topics](./01-html-topics.md) - more details from topics covered in Week 1
-* [CSS Topics](./02-css-topics.md) - more details from topics covered in Week 2
-* [Computing Concepts](./03-computing-concepts.md) - Key concepts for basic JavaScript/Blocky programming
+## Weekly Supplements
+
+Start here when you want material for a specific course week:
+
+* [Week-by-week supplement map](./weeks/README.md)
+
+## Topic Guides
+
+* [Computer Skills](00-computer-skills.md) - background skills like typing, file management, and so on.
+* [HTML Topics](./01-html-topics.md) - more details for early Web Development weeks.
+* [CSS Topics](./02-css-topics.md) - more details for styling, layout, and project weeks.
+* [Computing Concepts](./03-computing-concepts.md) - key concepts for basic JavaScript and block-based programming.
 
 
 ## Books
